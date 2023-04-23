@@ -70,4 +70,25 @@
 
 ***
 
+### Displaying data in App.js
+
+* Fetches name property from captured response in the data object.
+
+* Fetches temp property from captured response in the data object. The value is rounded and displayed as a whole number.
+
+* The if statement that checks if the main proper existed in the data object. If it exists it displays the value if it doesn’t it displays null.
+
+* The expression checks if the name property is defined which is fetched from the input field. It removes the bottom container div from the page when it refreshes.
+
+* {data.main ? <p [[sym-text:className='bold'>{data.main.feels_like.toFixed()}°C</p>(Z1904sL)]] : null} The jsx expression checks if the main feels like property exists, it then displays a whole number or integer values otherwise it displays null.
+
+* {data.main ? <p  : null} The jsx expression checks if the humidity property exists, it then displays the value otherwise it displays null.
+
+* {data.wind ? <p  KM/H</p> : null} The jsx expression checks if the main wind speed property exists, it then displays a whole number or integer values otherwise it displays null.
+
+![image](https://user-images.githubusercontent.com/32775876/233869875-db9f0ea4-6a4d-44cf-a110-4e839665e664.png)
+
+![image](https://user-images.githubusercontent.com/32775876/233869887-51f136d2-5bed-4dd3-af4a-f6083fadebb3.png)
+
+
 

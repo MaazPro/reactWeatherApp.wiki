@@ -36,6 +36,38 @@
 
 ***
 
+### Page Structure
 
+* The div with the  of “app” is the root div of the page which hold all the elements used in this project.
+
+* The div below with the  of “search” holds the input field element which is used to insert the data for the search query.
+
+* The div with the  of “container” is wrapper div that holds the elements that are used to display data on the front end.
+
+* The page is divided in to two portions top and bottom.
+
+* The div with  of “top” hold the div that displays the location inserted by the user.
+
+* The div with  of “temp” that displays the temperature from the Api.
+
+* The div with  of “description” is the div that is rotated to 279 degrees which will display the description of the weather fetched from the Api.
+
+* The div with  of “bottom” is the wrapper div which holds the elements that are displayed at the bottom of the page.
+
+* The div with  of “feels” displays the feels like value which is fetched from the Api.
+
+* It holds 1 child element “<p></p>” that will display the fetched value.
+
+* The div with className of “humidity” displays the humidity value which will be fetched from the Api. - It holds 1 child element “<p></p>” that displays the fetched value.
+
+* The div with className of “wind” that displays the wind speed value which will be fetched from the Api. - It holds 1 child element “<p></p>” that displays the fetched value.
+
+![image](https://user-images.githubusercontent.com/32775876/233869128-614d9903-6eb4-4727-9743-d28a86937a1d.png)
+
+![image](https://user-images.githubusercontent.com/32775876/233869223-25205907-5f5d-481b-9f3c-3d5a030012cb.png)
+
+![image](https://user-images.githubusercontent.com/32775876/233869246-0b5ccbaa-30cb-465e-aa6e-34e367f050cd.png)
+
+***
 
 

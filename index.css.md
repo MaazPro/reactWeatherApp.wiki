@@ -2,41 +2,74 @@
 
 * Imports google font.
 
-![image](https://user-images.githubusercontent.com/32775876/233869959-9f57193f-cce1-4fbf-96a3-41916c97b73f.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233869974-d423d725-db22-4240-9ae3-75f3e87db5c8.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233869987-d43a3034-e1f2-479e-bf11-bc95e689b8ea.png)
+```css
+1      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+2      
+```
 
 ***
 
 * Sets the default css property values.
 
-![image](https://user-images.githubusercontent.com/32775876/233870032-f9d4faeb-a708-44c3-be77-5a19bd5752a7.png)
+```css
+3      * {
+4        box-sizing: border-box;
+5        margin: 0;
+6        padding: 0;
+7      }
+```
 
 ***
 
 * Default properties.
 
-![image](https://user-images.githubusercontent.com/32775876/233870076-cdf724fa-609f-4838-aae4-849d2c83f53c.png)
+```css
+9      body {
+10       font-family: 'Outfit', 'Segoe UI', 'Roboto', 'Oxygen',
+11         'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+12         sans-serif;
+13       -webkit-font-smoothing: antialiased;
+14       -moz-osx-font-smoothing: grayscale;
+15     }
+16     
+```
 
 ***
 
 * Paragraph tag font size.
 
-![image](https://user-images.githubusercontent.com/32775876/233870103-9ab7d333-4e58-4adc-978b-293e7bcf0bcf.png)
+```css
+17     p {
+18       font-size: 1.6rem;
+19     }
+20     
+```
 
 ***
 
 * H1 tag font size.
 
-![image](https://user-images.githubusercontent.com/32775876/233870128-8560d96b-0e74-48d4-98c3-fe043945c6a1.png)
+```css
+21     h1 {
+22       font-size: 6rem;
+23     }
+```
 
 ***
 
 * The root div that holds all the elements.
 
-![image](https://user-images.githubusercontent.com/32775876/233870149-48b45541-8812-46ae-8a86-8135fb4291fd.png)
+### 📄 src/index.css
+```css
+25     .app {
+26       width: 100%;
+27       height: 100vh;
+28       position: relative;
+29       background-color: rgba(0,0,0,0.4);
+30       color: #fff;
+31     }
+32     
+```
 
 ***
 

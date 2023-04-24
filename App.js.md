@@ -30,9 +30,27 @@
 
 * By resetting the location value to non it clears the input field./snippet
 
-![image](https://user-images.githubusercontent.com/32775876/233868925-9e38940a-e1de-4110-88d1-f0ad4383df40.png) ![image](https://user-images.githubusercontent.com/32775876/233868945-d80870af-9c8b-4273-ad45-1e87787dbd5c.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233868958-66c88ece-8a54-4280-8f12-0cf0ffb9c0fa.png)
+```javascript
+1      import React, {useState} from 'react'
+2      import axios from 'axios'
+3      
+4      function App() {
+5      
+6        const [data, setData] = useState({})
+7        const [location, setLocation] = useState('')
+8        
+9        const url = `https://api.openweathermap.org/data/2.5/weather?q=${location}&units=metric&appid=a219b95eac21b3e02ace9179b96e8182`;
+10     
+11       const searchLocation = (event) => {
+12         if (event.key === 'Enter') {
+13           axios.get(url).then((response) => {
+14             setData(response.data)
+15             console.log(response.data)
+16           });
+17           setLocation('');
+18         }
+19       }
+```
 
 ***
 

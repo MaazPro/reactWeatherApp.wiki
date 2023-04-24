@@ -75,12 +75,30 @@
 
 * This adds a background image to the page and allows it to move according to the size of the screen.
 
-![image](https://user-images.githubusercontent.com/32775876/233870176-7092385f-fe6c-4731-a41c-6668a93be87a.png)
+### 📄 src/index.css
+```css
+33     .app:before {
+34       content: '';
+35       background: url('./assets/image.jpg') no-repeat center center/cover;
+36       position: absolute;
+37       width: 100%;
+38       height: 100%;
+39       top: 0;
+40       left: 0;
+41       z-index: -1;
+42     }
+```
 ***
 
 * This targets the search input field and places it in the center of the page with a little of padding “1rem”.
 
-![image](https://user-images.githubusercontent.com/32775876/233870198-c4fecc55-25ce-41bc-9966-6327b29ca48e.png)
+### 📄 src/index.css
+```css
+44     .app .search {
+45       text-align: center;
+46       padding: 1rem;
+47     }
+```
 
 ***
 
@@ -96,19 +114,41 @@
 
 * color: #f8f8f8; Font color of input field.
 
-![image](https://user-images.githubusercontent.com/32775876/233870271-ce3c988c-b03e-4d62-a402-3d67ff59787f.png)
+### 📄 src/index.css
+```css
+49     .app input {
+50       padding: .7rem 1.5rem;
+51       font-size: 1.2rem;
+52       border-radius: 25px;
+53       border: 1px solid rgba(255,255,255, 0.8);
+54       background: rgba(255,255,255, 0.1);
+55       color: #f8f8f8;
+56     }
+```
 
 ***
 
 * This sudo class targets the color of the place holder of the input field.
 
-![image](https://user-images.githubusercontent.com/32775876/233870294-3898b02c-7692-486b-8d10-f1490e797377.png)
+### 📄 src/index.css
+```css
+57     
+58     ::placeholder {
+59       color: #f8f8f8;
+60     }
+```
 
 ***
 
 * This adds the width span size of the page to the top container. It also adds a 1rem margin to the top and bottom of the container and adds auto width to right and left of the container (div).
 
-![image](https://user-images.githubusercontent.com/32775876/233870309-04ea0e28-bde8-44c7-8dc9-06bd4602eabf.png)
+### 📄 src/index.css
+```css
+74     .app .top {
+75       width: 100%;
+76       margin: 1rem auto;
+77     }
+```
 
 ***
 
@@ -130,7 +170,20 @@
 
 *  space-between; This places horizontal spacing between the elements.
 
-![image](https://user-images.githubusercontent.com/32775876/233870365-28741bd9-ab6c-4609-b487-3a036d0474a7.png)
+### 📄 src/index.css
+```css
+62     .container {
+63       max-width: 700px;
+64       height: 490px; 
+65       margin: auto;
+66       padding: 0 1rem;
+67       position: relative;
+68       top: 10%;
+69       display: flex;
+70       flex-direction: column;
+71       justify-content: space-between;
+72     }
+```
 
 ***
 
@@ -142,7 +195,15 @@
 
 * transform:  This rotates the element.
 
-![image](https://user-images.githubusercontent.com/32775876/233870403-1f446fac-f8a9-4db1-8027-6a01feaeda72.png)
+### 📄 src/index.css
+```css
+79     .app .description {
+80       position: relative;
+81       right: -90%;
+82       transform-origin: 0 0;
+83       transform: rotate(269deg);
+84     }
+```
 
 ***
 
@@ -162,13 +223,31 @@
 
 * background-color:  0.2); This adds a background color to the give which gives it its light silver appearance.
 
-![image](https://user-images.githubusercontent.com/32775876/233870456-cf597ed8-bae8-4bcb-a4a5-09cbee5557b3.png)
+### 📄 src/index.css
+```css
+86     .app .bottom {
+87       display: flex;
+88       justify-content: space-evenly;
+89       text-align: center;
+90       width: 100%;
+91       margin: 1rem auto;
+92       padding: 1rem;
+93       border-radius: 12px;
+94       background-color: rgba(255,255,255, 0.2);
+95     }
+```
 
 ***
 
 * Every element with a class name of “hold” will be bold or have a darker and bigger appearance.
 
-![image](https://user-images.githubusercontent.com/32775876/233870477-8f7a42da-15fe-4846-84e6-59dff0d572e1.png)
+### 📄 src/index.css
+```css
+96     
+97     .bold {
+98       font-weight: 700;
+99     }
+```
 
 ***
 

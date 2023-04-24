@@ -80,11 +80,53 @@
 
 * The div with className of “wind” that displays the wind speed value which will be fetched from the Api. - It holds 1 child element “<p></p>” that displays the fetched value.
 
-![image](https://user-images.githubusercontent.com/32775876/233869128-614d9903-6eb4-4727-9743-d28a86937a1d.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233869223-25205907-5f5d-481b-9f3c-3d5a030012cb.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233869246-0b5ccbaa-30cb-465e-aa6e-34e367f050cd.png)
+```javascript
+20       return (
+21         <div className="app">
+22           <div className="search">
+23           <input
+24               value={location}
+25               onChange={event => setLocation(event.target.value)}
+26               onKeyPress={searchLocation}
+27               placeholder='Enter Location'
+28               type="text" />
+29           </div>
+30          <div className='container'>
+31           
+32           <div className='top'>
+33             <div className='location'>
+34               <p>{data.name}</p>
+35             </div>
+36             <div className='temp'>
+37               {data.main ? <h1>{data.main.temp.toFixed()}°C</h1> : null}
+38             </div>
+39             <div className='description' >
+40             {data.weather ? <p>{data.weather[0].main}</p> : null}
+41             </div>
+42           </div>
+43           {data.name != undefined && 
+44                 <div className= 'bottom'>
+45                 <div className='feels'>
+46                 {data.main ? <p className='bold'>{data.main.feels_like.toFixed()}°C</p> : null}
+47                   <p>Feels like</p>
+48                 </div>
+49                 <div className='humidity'>
+50                 {data.main ? <p className='bold'>{data.main.humidity}%</p> : null}
+51                   <p>Humidty</p>
+52                 </div>
+53                 <div className='wind'>
+54                 {data.wind ? <p className='bold'>{data.wind.speed.toFixed()} KM/H</p> : null}
+55                 <p>Wind Speed</p>
+56                 </div>
+57               </div>
+58           }
+59          </div>
+60         </div>
+61       );
+62     }
+63     
+64     export default App;
+```
 
 ***
 
@@ -104,9 +146,41 @@
 
 * {data.wind ? <p  KM/H</p> : null} The jsx expression checks if the main wind speed property exists, it then displays a whole number or integer values otherwise it displays null.
 
-![image](https://user-images.githubusercontent.com/32775876/233869875-db9f0ea4-6a4d-44cf-a110-4e839665e664.png)
-
-![image](https://user-images.githubusercontent.com/32775876/233869887-51f136d2-5bed-4dd3-af4a-f6083fadebb3.png)
+```javascript
+30          <div className='container'>
+31           
+32           <div className='top'>
+33             <div className='location'>
+34               <p>{data.name}</p>
+35             </div>
+36             <div className='temp'>
+37               {data.main ? <h1>{data.main.temp.toFixed()}°C</h1> : null}
+38             </div>
+39             <div className='description' >
+40             {data.weather ? <p>{data.weather[0].main}</p> : null}
+41             </div>
+42           </div>
+43           {data.name != undefined && 
+44                 <div className= 'bottom'>
+45                 <div className='feels'>
+46                 {data.main ? <p className='bold'>{data.main.feels_like.toFixed()}°C</p> : null}
+47                   <p>Feels like</p>
+48                 </div>
+49                 <div className='humidity'>
+50                 {data.main ? <p className='bold'>{data.main.humidity}%</p> : null}
+51                   <p>Humidty</p>
+52                 </div>
+53                 <div className='wind'>
+54                 {data.wind ? <p className='bold'>{data.wind.speed.toFixed()} KM/H</p> : null}
+55                 <p>Wind Speed</p>
+56                 </div>
+57               </div>
+58           }
+59          </div>
+60         </div>
+61       );
+62     }
+```
 
 
 

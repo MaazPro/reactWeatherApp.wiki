@@ -17,11 +17,10 @@
 6        padding: 0;
 7      }
 ```
-
 ***
 
 * Default properties.
-
+###Default body properties
 ```css
 9      body {
 10       font-family: 'Outfit', 'Segoe UI', 'Roboto', 'Oxygen',
@@ -32,33 +31,30 @@
 15     }
 16     
 ```
-
 ***
 
 * Paragraph tag font size.
-
+### p tag
 ```css
 17     p {
 18       font-size: 1.6rem;
 19     }
 20     
 ```
-
 ***
 
 * H1 tag font size.
-
+### h
 ```css
 21     h1 {
 22       font-size: 6rem;
 23     }
 ```
-
 ***
 
 * The root div that holds all the elements.
+### .app class
 
-### 📄 src/index.css
 ```css
 25     .app {
 26       width: 100%;

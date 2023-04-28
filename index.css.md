@@ -44,7 +44,7 @@
 ***
 
 * H1 tag font size.
-### h
+### h1 tag
 ```css
 21     h1 {
 22       font-size: 6rem;
@@ -70,7 +70,7 @@
 
 * This adds a background image to the page and allows it to move according to the size of the screen.
 
-### 📄 src/index.css
+### .pp pseudo class
 ```css
 33     .app:before {
 34       content: '';

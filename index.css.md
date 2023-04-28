@@ -1,4 +1,4 @@
-### CSS file
+### google font
 
 * Imports google font.
 

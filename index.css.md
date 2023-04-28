@@ -84,7 +84,7 @@
 
 * This targets the search input field and places it in the center of the page with a little of padding “1rem”.
 
-### .search embedded in .app class
+### .search class embedded in .app class
 ```css
 44     .app .search {
 45       text-align: center;

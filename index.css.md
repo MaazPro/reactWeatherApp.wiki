@@ -54,7 +54,6 @@
 
 * The root div that holds all the elements.
 ### .app class
-
 ```css
 25     .app {
 26       width: 100%;
@@ -65,12 +64,10 @@
 31     }
 32     
 ```
-
 ***
 
 * This adds a background image to the page and allows it to move according to the size of the screen.
-
-### .pp pseudo class
+### .app pseudo class
 ```css
 33     .app:before {
 34       content: '';
@@ -87,14 +84,13 @@
 
 * This targets the search input field and places it in the center of the page with a little of padding “1rem”.
 
-### 📄 src/index.css
+### .search embedded in .app class
 ```css
 44     .app .search {
 45       text-align: center;
 46       padding: 1rem;
 47     }
 ```
-
 ***
 
 * This targets the input field’s appearance.
@@ -109,7 +105,7 @@
 
 * color: #f8f8f8; Font color of input field.
 
-### 📄 src/index.css
+### input element embedded in .app class 
 ```css
 49     .app input {
 50       padding: .7rem 1.5rem;
@@ -120,31 +116,28 @@
 55       color: #f8f8f8;
 56     }
 ```
-
 ***
 
 * This sudo class targets the color of the place holder of the input field.
 
-### 📄 src/index.css
+### ::placeholder selector
 ```css
 57     
 58     ::placeholder {
 59       color: #f8f8f8;
 60     }
 ```
-
 ***
 
 * This adds the width span size of the page to the top container. It also adds a 1rem margin to the top and bottom of the container and adds auto width to right and left of the container (div).
 
-### 📄 src/index.css
+### .top class embedded in .app class
 ```css
 74     .app .top {
 75       width: 100%;
 76       margin: 1rem auto;
 77     }
 ```
-
 ***
 
 * This targets the wrapper div of all the elements and makes the page mobile responsive.
@@ -165,7 +158,7 @@
 
 *  space-between; This places horizontal spacing between the elements.
 
-### 📄 src/index.css
+### .container class
 ```css
 62     .container {
 63       max-width: 700px;
@@ -179,7 +172,6 @@
 71       justify-content: space-between;
 72     }
 ```
-
 ***
 
 * position: relative; The relative property allows to position the div at different positions on the page.
@@ -190,7 +182,7 @@
 
 * transform:  This rotates the element.
 
-### 📄 src/index.css
+### .description class embedded in .app class
 ```css
 79     .app .description {
 80       position: relative;
@@ -199,7 +191,6 @@
 83       transform: rotate(269deg);
 84     }
 ```
-
 ***
 
 * display: flex; The property value pair below allows the use the flex-direction property value pair.
@@ -218,7 +209,7 @@
 
 * background-color:  0.2); This adds a background color to the give which gives it its light silver appearance.
 
-### 📄 src/index.css
+###  .bottom class embedded in .app class
 ```css
 86     .app .bottom {
 87       display: flex;
@@ -231,19 +222,17 @@
 94       background-color: rgba(255,255,255, 0.2);
 95     }
 ```
-
 ***
 
 * Every element with a class name of “hold” will be bold or have a darker and bigger appearance.
 
-### 📄 src/index.css
+###  .bold class
 ```css
 96     
 97     .bold {
 98       font-weight: 700;
 99     }
 ```
-
 ***
 
 
